@@ -1,0 +1,7 @@
+{
+  "name": "MediGuard Futuristic Dashboard",
+  "description": "A smart medicine reminder and emergency alert system with a futuristic interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

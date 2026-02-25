@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-medical-primary: #4f46e5;
+  --color-medical-success: #10b981;
+  --color-medical-danger: #ef4444;
+  --color-medical-warning: #f59e0b;
+  --color-medical-bg: #f8fafc;
+  --color-medical-card: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-medical-bg text-slate-900 font-sans antialiased;
+  }
+}
+
+.clinical-shadow {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 2px 10px -2px rgba(0, 0, 0, 0.03);
+}
+
+.emergency-pulse {
+  animation: emergency-pulse 2s infinite;
+}
+
+@keyframes emergency-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+  50% { box-shadow: 0 0 0 15px rgba(239, 68, 68, 0); }
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-slate-200;
+}
